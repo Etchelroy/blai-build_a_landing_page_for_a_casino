@@ -1,0 +1,7 @@
+Primary (Headlines, Labels): 'Inter', 'Segoe UI', sans-serif
+  – Weights: 600 (semi-bold), 700 (bold), 800 (extra-bold)
+  – Usage: H1, button labels, card titles, form labels
+  
+Secondary (Body, Fine Print): 'Inter', system-ui, sans-serif
+  – Weights: 400 (regular), 500 (medium), 600 (semi-bold)
+  – Usage: Paragraph text, descriptions, helper text
